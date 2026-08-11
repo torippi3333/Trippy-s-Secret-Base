@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+
+<meta charset="UTF-8">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<link rel="icon" href="logo.png">
+
+<title>送信中 - トリッピーの秘密基地</title>
+
+<style>
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+
+    background:#121212;
+    color:#fff;
+
+    font-family:sans-serif;
+
+    height:100vh;
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+
+}
+
+.container{
+
+    width:80%;
+    max-width:650px;
+    text-align:center;
+
+}
+
+.loading-title{
+
+    font-size:34px;
+    font-weight:900;
+
+    margin-bottom:40px;
+
+    animation:float 2s ease-in-out infinite;
+
+}
+
+@keyframes float{
+
+    0%,100%{
+
+        transform:translateY(0);
+
+    }
+
+    50%{
+
+        transform:translateY(-8px);
+
+    }
+
+}
+
+.bar-wrap{
+
+    width:100%;
+
+    height:18px;
+
+    background:#333;
+
+    border-radius:999px;
+
+    overflow:hidden;
+
+}
+
+.bar{
+
+    width:0%;
+
+    height:100%;
+
+    background:#fff;
+
+    transition:.05s linear;
+
+}
+
+.percent{
+
+    margin-top:18px;
+
+    font-size:20px;
+
+    font-weight:bold;
+
+}
+
+@media(max-width:768px){
+
+.loading-title{
+
+font-size:26px;
+
+}
+
+.container{
+
+width:90%;
+
+}
+
+}
+
+</style>
+
+</head>
+
+<body>
+
+<div class="container">
+
+<div class="loading-title">
+
+お問い合わせ送信中
+
+</div>
+
+<div class="bar-wrap">
+
+<div class="bar" id="bar"></div>
+
+</div>
+
+<div class="percent" id="percent">
+
+0%
+
+</div>
+
+</div>
+
+<script>
+
+const data = JSON.parse(sessionStorage.getItem("contactData"));
+
+if (!data) {
+
+    alert("送信データがありません。");
+
+    location.href = "contact.html";
+
+}
+
+let percent=0;
+
+const bar=document.getElementById("bar");
+
+const percentText=document.getElementById("percent");
+
+const timer=setInterval(()=>{
+
+percent++;
+
+bar.style.width=percent+"%";
+
+percentText.textContent=percent+"%";
+
+if(percent>=100){
+
+clearInterval(timer);
+
+fetch("https://formspree.io/f/mdkebpdy",{
+
+method:"POST",
+
+headers:{
+
+"Content-Type":"application/json",
+
+"Accept":"application/json"
+
+},
+
+body:JSON.stringify(data)
+
+})
+
+.then(response=>{
+
+if(response.ok){
+
+sessionStorage.removeItem("contactData");
+
+location.href="complete.html";
+
+}else{
+
+alert("送信に失敗しました。");
+
+history.back();
+
+}
+
+})
+
+.catch(()=>{
+
+alert("通信エラーが発生しました。");
+
+history.back();
+
+});
+
+}
+
+},25);
+
+</script>
+
+</body>
+
+</html>

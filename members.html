@@ -1,0 +1,375 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="icon" href="logo.png">
+  <title>メンバー紹介 - トリッピーの秘密基地</title>
+
+  <!-- Font Awesome -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- 起動画面 -->
+<div id="intro"></div>
+
+<!-- 波 -->
+<canvas id="waveCanvas"></canvas>
+
+<header class="header">
+
+<div class="logo">
+  <img src="logo.png" alt="ロゴ">
+  <span>トリッピーの秘密基地</span>
+</div>
+
+<!-- ハンバーガー -->
+<div class="menu-btn" id="menuBtn">
+
+  <span class="line line1"></span>
+  <span class="line line2"></span>
+  <span class="line line3"></span>
+
+</div>
+
+</header>
+
+<!-- 背景ぼかし -->
+<div class="overlay" id="overlay"></div>
+
+
+<link
+rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"
+/>
+
+<nav class="nav" id="nav">
+
+  <!-- ホーム -->
+  <div class="nav-item">
+
+    <i class="fa-solid fa-house"></i>
+
+    <div class="line-wrap">
+
+      <a href="loading.html?name=ホーム&url=index.html">ホーム</a>
+
+      <div class="line-menu"></div>
+
+    </div>
+
+  </div>
+
+  <!-- メンバー紹介 -->
+  <div class="nav-item">
+
+    <i class="fa-solid fa-users"></i>
+
+    <div class="line-wrap">
+
+      <a href="loading.html?name=メンバー紹介&url=members.html">メンバー紹介</a>
+
+      <div class="line-menu"></div>
+
+    </div>
+
+  </div>
+
+  <!-- Discord -->
+  <div class="nav-item">
+
+    <i class="fa-brands fa-discord"></i>
+
+    <div class="line-wrap">
+
+      <a href="loading.html?name=Discord&url=discord.html">Discord</a>
+
+      <div class="line-menu"></div>
+
+    </div>
+
+  </div>
+
+  <!-- お問い合わせ -->
+  <div class="nav-item">
+
+    <i class="fa-solid fa-envelope"></i>
+
+    <div class="line-wrap">
+
+      <a href="loading.html?name=お問い合わせ&url=contact.html">お問い合わせ</a>
+
+      <div class="line-menu"></div>
+
+    </div>
+
+  </div>
+
+</nav>
+
+<main class="main">
+
+    <h1>メンバー紹介</h1>
+
+    <section class="member-container">
+
+        <!-- Leader -->
+        <article class="member-card">
+
+            <div class="member-image">
+                <img src="torippi_3333.png" alt="トリッピー">
+            </div>
+
+            <h2 class="member-name">
+                トリッピー
+            </h2>
+
+            <div class="member-line"></div>
+
+            <p class="member-role">
+                リーダー
+            </p>
+
+            <div class="member-line"></div>
+
+            <div class="member-social">
+
+                <!-- YouTube -->
+                <a href="loading.html?name=トリッピーのYouTube&url=https://youtube.com/@torippi_3333?si=63H8d6_6IDe4jYPz" class="social-link">
+                <i class="fa-brands fa-youtube"></i>
+                </a>
+
+                <!-- X -->
+                <a href="loading.html?name=トリッピーの𝕏&url=https://x.com/torippi_3333?s=11&t=v04JV2CTehCFBd11DD_GFg" class="social-link">
+                <i class="fa-brands fa-x-twitter"></i>
+                </a>
+
+                <!-- Instagram（未公開） -->
+                <a href="#" class="social-link disabled" data-name="トリッピーのInstagram">
+                <i class="fa-brands fa-instagram"></i>
+                </a>
+
+                <!-- TikTok（未公開） -->
+                <a href="#" class="social-link disabled" data-name="トリッピーのTikTok">
+                <i class="fa-brands fa-tiktok"></i>
+                </a>
+
+                <!-- Discord（未公開） -->
+                <a href="#" class="social-link disabled" data-name="トリッピーのDiscord">
+                <i class="fa-brands fa-discord"></i>
+                </a>
+
+            </div>
+
+        </article>
+
+        <!-- Member 2 -->
+        <article class="member-card">
+
+            <div class="member-image">
+                <img src="kaikai.png" alt="かいかい">
+            </div>
+
+            <h2 class="member-name">
+                かいかい
+            </h2>
+
+            <div class="member-line"></div>
+
+            <p class="member-role">
+                副リーダー
+            </p>
+
+            <div class="member-line"></div>
+
+            <div class="member-social">
+
+                <!-- YouTube -->
+                <a href="loading.html?name=かいかいのYouTube&url=https://youtube.com/channel/UCNL4QO-xQk_MUdPSpt1uSHA?si=B94GOvoSddunNrX_" class="social-link">
+                <i class="fa-brands fa-youtube"></i>
+                </a>
+
+                <!-- X （未公開） -->
+                <a href="#" class="social-link disabled" data-name="かいかいの𝕏">
+                <i class="fa-brands fa-x-twitter"></i>
+                </a>
+
+                <!-- Instagram（未公開） -->
+                <a href="#" class="social-link disabled" data-name="かいかいのInstagram">
+                <i class="fa-brands fa-instagram"></i>
+                </a>
+
+                <!-- TikTok（未公開） -->
+                <a href="#" class="social-link disabled" data-name="かいかいのTikTok">
+                <i class="fa-brands fa-tiktok"></i>
+                </a>
+
+                <!-- Discord （未公開） -->
+                <a href="#" class="social-link disabled" data-name="かいかいのDiscord">
+                <i class="fa-brands fa-discord"></i>
+                </a>
+                
+            </div>
+
+        </article>
+
+        <!-- Member 3 -->
+        <article class="member-card">
+
+            <div class="member-image">
+                <img src="nunutu.png" alt="ぬぬつ">
+            </div>
+
+            <h2 class="member-name">
+                ぬぬつ
+            </h2>
+
+            <div class="member-line"></div>
+
+            <p class="member-role">
+                メンバー
+            </p>
+
+            <div class="member-line"></div>
+
+            <div class="member-social">
+
+                <!-- YouTube （未公開） -->
+                <a href="#" class="social-link disabled" data-name="ぬぬつのYouTube">
+                <i class="fa-brands fa-youtube"></i>
+                </a>
+
+                <!-- X （未公開） -->
+                <a href="#" class="social-link disabled" data-name="ぬぬつの𝕏">
+                <i class="fa-brands fa-x-twitter"></i>
+                </a>
+
+                <!-- Instagram（未公開） -->
+                <a href="#" class="social-link disabled" data-name="ぬぬつのInstagram">
+                <i class="fa-brands fa-instagram"></i>
+                </a>
+
+                <!-- TikTok（未公開） -->
+                <a href="#" class="social-link disabled" data-name="ぬぬつのTikTok">
+                <i class="fa-brands fa-tiktok"></i>
+                </a>
+
+                <!-- Discord （未公開） -->
+                <a href="#" class="social-link disabled" data-name="ぬぬつのDiscord">
+                <i class="fa-brands fa-discord"></i>
+                </a>
+
+            </div>
+
+        </article>
+
+        <!-- Member 4 -->
+        <article class="member-card">
+
+            <div class="member-image">
+                <img src="tacchi.png" alt="タッチ">
+            </div>
+
+            <h2 class="member-name">
+                タッチ
+            </h2>
+
+            <div class="member-line"></div>
+
+            <p class="member-role">
+                メンバー
+            </p>
+
+            <div class="member-line"></div>
+
+            <div class="member-social">
+
+                <!-- YouTube -->
+                <a href="loading.html?name=タッチのYouTube&url=https://www.youtube.com/@tv-yt1ki" class="social-link">
+                <i class="fa-brands fa-youtube"></i>
+                </a>
+
+                <!-- X -->
+                <a href="loading.html?name=タッチの𝕏&url=https://x.com/mcqlb7itlx1682?s=11&t=v04JV2CTehCFBd11DD_GFg=" class="social-link">
+                <i class="fa-brands fa-x-twitter"></i>
+                </a>
+
+                <!-- Instagram（未公開） -->
+                <a href="#" class="social-link disabled" data-name="タッチのInstagram">
+                <i class="fa-brands fa-instagram"></i>
+                </a>
+
+                <!-- TikTok -->
+                <a href="loading.html?name=タッチのTikTok&url=https://www.tiktok.com/@user4307951247166" class="social-link">
+                <i class="fa-brands fa-tiktok"></i>
+                </a>
+
+                <!-- Discord -->
+                <a href="loading.html?name=タッチのDiscord&url=https://discord.gg/JFbQnemE" class="social-link">
+                <i class="fa-brands fa-discord"></i>
+                </a>
+                
+            </div>
+
+        </article>
+
+        <!-- Member 5 -->
+        <article class="member-card">
+
+            <div class="member-image">
+                <img src="tagame.png" alt="タガメ">
+            </div>
+
+            <h2 class="member-name">
+                タガメ
+            </h2>
+
+            <div class="member-line"></div>
+
+            <p class="member-role">
+                メンバー
+            </p>
+
+            <div class="member-line"></div>
+
+            <div class="member-social">
+
+                <!-- YouTube （未公開） -->
+                <a href="#" class="social-link disabled" data-name="タガメのYouTube">
+                <i class="fa-brands fa-youtube"></i>
+                </a>
+
+                <!-- X （未公開） -->
+                <a href="#" class="social-link disabled" data-name="タガメの𝕏">
+                <i class="fa-brands fa-x-twitter"></i>
+                </a>
+
+                <!-- Instagram（未公開） -->
+                <a href="#" class="social-link disabled" data-name="タガメのInstagram">
+                <i class="fa-brands fa-instagram"></i>
+                </a>
+
+                <!-- TikTok（未公開） -->
+                <a href="#" class="social-link disabled" data-name="タガメのTikTok">
+                <i class="fa-brands fa-tiktok"></i>
+                </a>
+
+                <!-- Discord （未公開） -->
+                <a href="#" class="social-link disabled" data-name="タガメのDiscord">
+                <i class="fa-brands fa-discord"></i>
+                </a>
+
+            </div>
+
+        </article>
+
+    </section>
+
+</main>
+
+<script src="script.js"></script>
+</body>
+</html>

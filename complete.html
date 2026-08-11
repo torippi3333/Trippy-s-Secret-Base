@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="ja">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>送信完了 - トリッピーの秘密基地</title>
+
+<link rel="icon" href="logo.png">
+
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+
+<style>
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+
+    background:#121212;
+
+    color:#fff;
+
+    font-family:sans-serif;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    min-height:100vh;
+
+}
+
+.container{
+
+    width:90%;
+
+    max-width:500px;
+
+    text-align:center;
+
+}
+
+/* アイコン */
+
+.success-icon{
+
+    font-size:90px;
+
+    color:#4ade80;
+
+    margin-bottom:30px;
+
+    animation:pop 1.2s ease infinite;
+
+}
+
+@keyframes pop{
+
+    0%,100%{
+
+        transform:scale(1);
+
+    }
+
+    50%{
+
+        transform:scale(1.08);
+
+    }
+
+}
+
+/* タイトル */
+
+h1{
+
+    font-size:36px;
+
+    margin-bottom:15px;
+
+    font-weight:900;
+
+}
+
+/* 説明 */
+
+p{
+
+    color:#bdbdbd;
+
+    line-height:1.8;
+
+    margin-bottom:40px;
+
+}
+
+/* ボタン */
+
+.home-btn{
+
+    display:inline-flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    gap:10px;
+
+    width:240px;
+
+    height:58px;
+
+    text-decoration:none;
+
+    color:#fff;
+
+    font-size:20px;
+
+    font-weight:bold;
+
+    border-radius:16px;
+
+    background:linear-gradient(180deg,#62d7ff,#2d82ff);
+
+    box-shadow:0 8px 0 #1d5fd6;
+
+    transition:.15s;
+
+}
+
+.home-btn:hover{
+
+    transform:translateY(-2px);
+
+}
+
+.home-btn:active{
+
+    transform:translateY(6px);
+
+    box-shadow:0 2px 0 #1d5fd6;
+
+}
+
+/* スマホ */
+
+@media(max-width:768px){
+
+    .success-icon{
+
+        font-size:72px;
+
+    }
+
+    h1{
+
+        font-size:28px;
+
+    }
+
+    p{
+
+        font-size:15px;
+
+    }
+
+    .home-btn{
+
+        width:100%;
+
+        font-size:18px;
+
+    }
+
+}
+
+</style>
+
+</head>
+
+<body>
+
+<div class="container">
+
+    <div class="success-icon">
+        <i class="fa-solid fa-circle-check"></i>
+    </div>
+
+    <h1>送信しました！</h1>
+
+    <p>
+        お問い合わせありがとうございます。<br>
+        内容を確認後、ご返信いたします。
+    </p>
+
+    <a href="loading.html?name=ホーム&url=index.html" class="home-btn">
+
+        <i class="fa-solid fa-house"></i>
+
+        ホームへ戻る
+
+    </a>
+
+</div>
+
+</body>
+
+</html>

@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="icon" href="logo.png">
+  <title>お問い合わせ - トリッピーの秘密基地</title>
+
+  <!-- Font Awesome -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- 起動画面 -->
+<div id="intro"></div>
+
+<!-- 波 -->
+<canvas id="waveCanvas"></canvas>
+
+<header class="header">
+
+<div class="logo">
+  <img src="logo.png" alt="ロゴ">
+  <span>トリッピーの秘密基地</span>
+</div>
+
+<!-- ハンバーガー -->
+<div class="menu-btn" id="menuBtn">
+
+  <span class="line line1"></span>
+  <span class="line line2"></span>
+  <span class="line line3"></span>
+
+</div>
+
+</header>
+
+<!-- 背景ぼかし -->
+<div class="overlay" id="overlay"></div>
+
+
+<link
+rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"
+/>
+
+<nav class="nav" id="nav">
+
+  <!-- ホーム -->
+  <div class="nav-item">
+
+    <i class="fa-solid fa-house"></i>
+
+    <div class="line-wrap">
+
+      <a href="loading.html?name=ホーム&url=index.html">ホーム</a>
+
+      <div class="line-menu"></div>
+
+    </div>
+
+  </div>
+
+  <!-- メンバー紹介 -->
+  <div class="nav-item">
+
+    <i class="fa-solid fa-users"></i>
+
+    <div class="line-wrap">
+
+      <a href="loading.html?name=メンバー紹介&url=members.html">メンバー紹介</a>
+
+      <div class="line-menu"></div>
+
+    </div>
+
+  </div>
+
+  <!-- Discord -->
+  <div class="nav-item">
+
+    <i class="fa-brands fa-discord"></i>
+
+    <div class="line-wrap">
+
+      <a href="loading.html?name=Discord&url=discord.html">Discord</a>
+
+      <div class="line-menu"></div>
+
+    </div>
+
+  </div>
+
+  <!-- お問い合わせ -->
+  <div class="nav-item">
+
+    <i class="fa-solid fa-envelope"></i>
+
+    <div class="line-wrap">
+
+      <a href="loading.html?name=お問い合わせ&url=contact.html">お問い合わせ</a>
+
+      <div class="line-menu"></div>
+
+    </div>
+
+  </div>
+
+</nav>
+
+<main class="main">
+
+<!-- メイン -->
+<main class="main contact-main">
+
+    <div class="contact-card">
+
+        <h1>
+            <i class="fa-solid fa-envelope"></i>
+            お問い合わせ
+        </h1>
+
+        <p class="contact-text">
+            ご質問・ご要望などございましたら<br>
+            お気軽にお問い合わせください。
+        </p>
+
+<form id="contactForm">
+
+    <label>
+        <i class="fa-solid fa-user"></i>
+        お名前
+    </label>
+
+    <input
+        type="text"
+        name="name"
+        placeholder="お名前を入力"
+        required
+    >
+
+    <label>
+        <i class="fa-solid fa-envelope"></i>
+        メールアドレス
+    </label>
+
+    <input
+        type="email"
+        name="email"
+        placeholder="example@email.com"
+        required
+    >
+
+    <label>
+        <i class="fa-solid fa-tag"></i>
+        件名
+    </label>
+
+    <input
+        type="text"
+        name="subject"
+        placeholder="件名を入力"
+    >
+
+    <label>
+        <i class="fa-solid fa-comment-dots"></i>
+        お問い合わせ内容
+    </label>
+
+    <textarea
+        name="message"
+        rows="7"
+        placeholder="お問い合わせ内容をご入力ください。"
+        required
+    ></textarea>
+
+    <button type="submit" class="send-btn">
+        <i class="fa-solid fa-paper-plane"></i>
+        送信する
+    </button>
+
+        </form>
+
+    </div>
+
+</main>
+
+<script src="script.js"></script>
+</body>
+</html>
